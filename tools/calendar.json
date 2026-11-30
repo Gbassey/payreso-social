@@ -274,7 +274,7 @@
         {
           "kind": "cover",
           "tag": "Invoice checklist",
-          "headline": "5 things every invoice [should include]",
+          "headline": "4 things every invoice [should include]",
           "sub": "Fewer questions, faster payment →"
         },
         {
@@ -298,8 +298,8 @@
         {
           "kind": "point",
           "num": "04",
-          "title": "How to pay",
-          "body": "Your bank details, plus who to contact with questions."
+          "title": "Who it's from, how to pay",
+          "body": "Both business names and addresses, plus your bank details."
         },
         {
           "kind": "cta",
@@ -309,9 +309,9 @@
         }
       ],
       "captions": {
-        "linkedin": "Unclear invoices give slow payers an easy excuse to wait.\n\nEvery invoice your business sends should have:\n\n1. A unique invoice number\n2. The invoice date, supply date and due date\n3. A plain description of the work, with quantities and prices\n4. How to pay, and who to contact with questions\n\nIf you're VAT registered, HMRC requires extra details, so check gov.uk.\n\nPayReso builds these into every branded invoice, with your bank details and a PDF.\n\nWhat's the most common excuse you hear for a late payment?",
-        "instagram": "Your invoice checklist ✅\n\n☑️ Unique invoice number\n☑️ Clear dates (incl. due date)\n☑️ What it's for\n☑️ How to pay\n\nClear invoices get paid faster. Save this! Founding Pilot open: link in bio.\n\n#invoicing #smallbusinessuk #freelanceuk #cashflow #businesstips #payreso",
-        "facebook": "Clear invoices get paid faster. Every invoice should have a unique number, clear dates including the due date, a plain description of the work, and how to pay.\n\nPayReso creates branded invoices with your bank details and a PDF built in: payresoai.com"
+        "linkedin": "Unclear invoices give late payers an easy reason to wait.\n\nFour things every UK small business invoice should include:\n\n1. A unique invoice number\n2. The invoice date, the supply date and the payment due date\n3. A plain description of the work, with quantities and prices\n4. Your business name and address, your customer's, and how to pay\n\nPicture a Leeds decorator invoicing a property firm: \"Invoice\" with no number and no due date means the accounts team has to ask, and the payment run goes by without it.\n\nIf you're VAT registered, HMRC asks for extra details, so check gov.uk.\n\nPayReso builds these into every branded invoice, with your logo, bank details and a PDF.\n\nWhat's one detail you added to your invoices that cut down on payment queries?",
+        "instagram": "Your invoice checklist ✅\n\n☑️ Unique invoice number\n☑️ Clear dates (incl. due date)\n☑️ What it's for\n☑️ Who it's from + how to pay\n\nClear invoices mean fewer questions. Save this! Founding Pilot open: link in bio.\n\n#invoicing #smallbusinessuk #freelanceuk #cashflow #businesstips #payreso",
+        "facebook": "Clear invoices mean fewer questions before payment. Every invoice should have a unique number, clear dates including the due date, a plain description of the work, both business names and addresses, and how to pay.\n\nPayReso creates branded invoices with your logo, bank details and a PDF built in: payresoai.com"
       }
     },
     {
