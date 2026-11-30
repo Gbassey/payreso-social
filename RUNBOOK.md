@@ -101,8 +101,9 @@ image icon in the editor (its menu sits over Edit by network and opens Adobe Exp
 happens, `prKillAdobe()` removes the overlay safely).
 
 ## 7b. Founder LinkedIn draft (Tue, Wed, Thu only, when `captions.founder` exists)
-**Only once the founder's personal LinkedIn is connected in Metricool** (see the project doc;
-until then skip this step). Create a second post for the founder's personal profile with the same
+Brand **"Godwin - personal"**: blogId=8463878, userId=6522694 (LinkedIn profile "Godwin Okon- MSc, BBA",
+connected 30 Nov 2026). Planner: https://app.metricool.com/planner?blogId=8463878&userId=6522694
+(the helpers work the same; this brand has only LinkedIn, so skip prEditByNetwork and set the caption directly). Create a second post for the founder's personal profile with the same
 images and `captions.founder`, date TARGET 10:00 AM, and **save it as a Draft, never Schedule**.
 The founder approves founder posts himself. Never post to the personal profile in bursts: one
 draft per run at most.
