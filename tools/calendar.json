@@ -526,6 +526,532 @@
         "instagram": "Every feature starts with a real problem 💡\n\nWe're building PayReso in public, around the everyday headaches of late payment: the invoice nobody can find, the \"we'll pay Friday\" that never comes, the evening lost to chasing.\n\nWhat's your worst late-payment headache? Tell us in the comments. It could shape what we build next.\n\npayresoai.com\n\n#buildinpublic #founderstory #smallbusinessuk #ukstartup #latepayment #payreso",
         "facebook": "We're building PayReso in public, and every feature starts with a real late-payment problem: the invoice nobody can find, the \"we'll pay Friday\" that never comes, the evening lost to chasing.\n\nWhat's your worst late-payment headache? Tell us in the comments. It could shape what we build next.\n\npayresoai.com"
       }
+    },
+    {
+      "date": "2026-12-14",
+      "type": "carousel",
+      "pillar": "product features",
+      "topic": "What your customer sees when you send an invoice",
+      "bg_prompt": "Photo of a smartphone lying on a wooden cafe table next to a coffee cup, screen glowing softly and out of focus, deep navy and blue colour grade, cinematic, soft focus, no readable text, no logos, no faces",
+      "slides": [
+        {
+          "kind": "cover",
+          "tag": "Inside PayReso",
+          "headline": "What your customer sees [when you invoice]",
+          "sub": "One link, everything they need →"
+        },
+        {
+          "kind": "point",
+          "num": "01",
+          "title": "The invoice",
+          "body": "Your logo and business details, with a PDF they can download."
+        },
+        {
+          "kind": "point",
+          "num": "02",
+          "title": "How to pay",
+          "body": "Your bank details, right there on the page."
+        },
+        {
+          "kind": "point",
+          "num": "03",
+          "title": "Quick replies",
+          "body": "Buttons to tell you what's happening, without writing an email."
+        },
+        {
+          "kind": "point",
+          "num": "04",
+          "title": "One thread",
+          "body": "Messages stay with the invoice, so nothing gets lost."
+        },
+        {
+          "kind": "cta",
+          "headline": "Make paying you [the easy part.]",
+          "body": "Founding Pilot places are open.",
+          "button": "payresoai.com"
+        }
+      ],
+      "captions": {
+        "linkedin": "Late payment often starts with friction: the customer can't find the invoice, the bank details or the right person to reply to.\n\nPicture a Cardiff marketing consultant who sends a £2,200 invoice as an email attachment. It gets forwarded twice, the bank details are buried in a PDF, and three weeks later nobody is sure who has it.\n\nWhen UK small businesses send an invoice with PayReso, the customer gets one link with:\n1. The invoice, with your logo and business details, plus a PDF.\n2. Your bank details.\n3. Quick reply buttons, so they can tell you what's happening.\n4. A message thread that stays with the invoice.\n\nWhat's the most common reason your invoices get stuck on the customer's side?",
+        "instagram": "What your customer sees when you invoice with PayReso 👀\n\n📄 The invoice + PDF, with your logo and details\n🏦 Your bank details\n💬 Quick reply buttons\n🧵 One message thread per invoice\n\nSwipe through 👉 Founding Pilot open: link in bio.\n\n#invoicing #smallbusinessuk #latepayment #cashflow #payreso",
+        "facebook": "When you send an invoice with PayReso, your customer gets one link: the invoice and PDF with your logo and business details, your bank details, quick reply buttons and a message thread that stays with the invoice.\n\nSwipe to see it. payresoai.com"
+      }
+    },
+    {
+      "date": "2026-12-15",
+      "type": "carousel",
+      "pillar": "late-payment education",
+      "topic": "How statutory late payment interest is worked out",
+      "bg_prompt": "Photo of a calculator, a pen and a printed spreadsheet on an office desk under a warm lamp, shallow depth of field, deep navy and blue colour grade, cinematic, soft focus, no readable text, no logos, no faces",
+      "slides": [
+        {
+          "kind": "cover",
+          "tag": "Know your rights",
+          "headline": "How late payment [interest] is worked out",
+          "sub": "Step by step →"
+        },
+        {
+          "kind": "point",
+          "num": "01",
+          "title": "The rate",
+          "body": "For B2B debts: 8% above the Bank of England base rate."
+        },
+        {
+          "kind": "point",
+          "num": "02",
+          "title": "Yearly amount",
+          "body": "Multiply the amount owed by that rate."
+        },
+        {
+          "kind": "point",
+          "num": "03",
+          "title": "Daily amount",
+          "body": "Divide the yearly figure by 365."
+        },
+        {
+          "kind": "point",
+          "num": "04",
+          "title": "Days late",
+          "body": "Multiply by the number of days the invoice is overdue."
+        },
+        {
+          "kind": "cta",
+          "headline": "Know the numbers [before you chase.]",
+          "body": "General info, not legal advice.",
+          "button": "payresoai.com"
+        }
+      ],
+      "captions": {
+        "linkedin": "Late payment interest is a right many UK small businesses never use, often because the maths feels fiddly.\n\nFor business-to-business debts, statutory interest is 8% above the Bank of England base rate, unless your contract sets a different rate. Gov.uk explains it in three steps:\n1. Amount owed × the rate = the yearly interest.\n2. Divide by 365 = the daily interest.\n3. Multiply by the number of days late.\n\nIf you decide to claim it, gov.uk suggests sending a new invoice for the interest.\n\nPicture a Norwich printer owed £4,000 for 45 days. Most owners would rather keep the customer than charge interest, but knowing the number gives you a calm, factual place to start the conversation.\n\nHave you ever added interest to a late invoice, or do you prefer not to?\n\nGeneral info, not legal advice.",
+        "instagram": "How late payment interest is worked out 🧮\n\n1️⃣ Rate: 8% above the Bank of England base rate (B2B)\n2️⃣ Amount × rate = yearly interest\n3️⃣ ÷ 365 = daily interest\n4️⃣ × days late\n\nSave this for later 📌 General info, not legal advice.\n\n#latepayment #smallbusinessuk #cashflow #businesstips #payreso",
+        "facebook": "For B2B debts, UK statutory interest is 8% above the Bank of England base rate (unless your contract says otherwise). Amount × rate = yearly interest, ÷ 365 = daily interest, × days late.\n\nSwipe for the steps. General info, not legal advice. payresoai.com",
+        "founder": "Most small business owners I talk to know they're allowed to charge interest on late invoices. Very few ever do.\n\nThe reason isn't the maths. It's the relationship. Nobody wants to be the supplier who sends an interest invoice to a customer they like.\n\nWhat I've learned building PayReso: knowing your number still matters. It turns \"you're late again\" into a calm, factual conversation, even if you decide to waive it.\n\nHave you ever charged late payment interest? How did the customer react?\n\nGeneral info, not legal advice.\n\n— Godwin"
+      }
+    },
+    {
+      "date": "2026-12-16",
+      "type": "static",
+      "pillar": "founding pilot",
+      "topic": "Founding Pilot: help shape PayReso",
+      "bg_prompt": "Photo of a small team's hands around a table with laptops and notebooks in a cosy studio, warm lamps, deep navy and blue colour grade, cinematic, soft focus, no readable text, no logos, no faces",
+      "slides": [
+        {
+          "kind": "static",
+          "tag": "Founding Pilot",
+          "headline": "Help shape how UK businesses [get paid on time.]",
+          "sub": "Founding pricing for early users: payresoai.com"
+        }
+      ],
+      "captions": {
+        "linkedin": "UK small businesses spend hours every month chasing late payments. We're building PayReso to take some of that admin off your plate.\n\nFounding Pilot places are open. Pilot users get founding pricing and a direct line to the team, and their feedback shapes what we build next.\n\nWhat's live today: branded invoices, automatic polite reminders, Reso (our assistant) and Predict, which flags customers who may pay late.\n\nPicture a Brighton landscaping business with ten customers on 30-day terms. The hours spent sending \"just a gentle reminder\" emails are exactly what PayReso is designed to save.\n\nIf you could hand one part of invoice chasing to software, which part would it be?",
+        "instagram": "Founding Pilot places are open 🚀\n\nHelp shape how UK businesses get paid on time:\n✅ Founding pricing\n✅ Direct line to the team\n✅ Your feedback shapes what we build\n\nLink in bio 👆\n\n#foundingpilot #smallbusinessuk #latepayment #ukstartup #payreso",
+        "facebook": "Founding Pilot places are open. Get founding pricing, a direct line to the team, and a say in what PayReso builds next.\n\nBranded invoices, automatic reminders, Reso and Predict are live today. payresoai.com",
+        "founder": "I'm looking for a small group of UK business owners to help shape PayReso.\n\nThe Founding Pilot comes with founding pricing, but the real reason I want pilot users is feedback. Late payment looks different in every business, and I'd rather build from your reality than my assumptions.\n\nIf you invoice other businesses and chasing payment eats into your week, I'd love to hear from you. Message me here.\n\n— Godwin"
+      }
+    },
+    {
+      "date": "2026-12-17",
+      "type": "carousel",
+      "pillar": "late-payment education",
+      "topic": "How to write a polite payment reminder",
+      "bg_prompt": "Photo of a laptop on a tidy desk with an email window blurred on screen, notepad and pen beside it, evening light, deep navy and blue colour grade, cinematic, soft focus, no readable text, no logos, no faces",
+      "slides": [
+        {
+          "kind": "cover",
+          "tag": "Email template",
+          "headline": "How to write a [polite] payment reminder",
+          "sub": "4 parts that get replies →"
+        },
+        {
+          "kind": "point",
+          "num": "01",
+          "title": "Clear subject",
+          "body": "Invoice number, amount and due date, so it's easy to find."
+        },
+        {
+          "kind": "point",
+          "num": "02",
+          "title": "Friendly opener",
+          "body": "Assume it's an oversight. Most late payments are."
+        },
+        {
+          "kind": "point",
+          "num": "03",
+          "title": "Make it easy",
+          "body": "Attach the invoice again and repeat your bank details."
+        },
+        {
+          "kind": "point",
+          "num": "04",
+          "title": "Ask one question",
+          "body": "\"Can you confirm when this will be paid?\" invites a reply."
+        },
+        {
+          "kind": "cta",
+          "headline": "Polite reminders, [on autopilot.]",
+          "body": "PayReso sends them for you.",
+          "button": "payresoai.com"
+        }
+      ],
+      "captions": {
+        "linkedin": "A polite payment reminder gets better results than an angry one, and it's quicker to write when you follow a pattern.\n\nFor UK small businesses, a good late payment email has four parts:\n1. A clear subject: \"Invoice 1042, £1,250, due 1 December\".\n2. A friendly opener that assumes it's an oversight.\n3. Everything they need to pay: the invoice again and your bank details.\n4. One simple question: \"Can you confirm when this will be paid?\"\n\nPicture a York bookkeeper chasing a £1,250 invoice. A reminder like this is easy to forward to the right person, and the question makes a reply more likely than silence.\n\nWhat's the opening line you use when you chase a late invoice?",
+        "instagram": "How to write a polite payment reminder ✉️\n\n1️⃣ Clear subject: invoice no., amount, due date\n2️⃣ Friendly opener\n3️⃣ Attach the invoice + bank details\n4️⃣ Ask one question\n\nOr let PayReso send polite reminders for you 🙌 Link in bio.\n\n#latepayment #smallbusinessuk #invoicing #businesstips #payreso",
+        "facebook": "The 4 parts of a polite payment reminder: a clear subject line, a friendly opener, everything they need to pay, and one simple question.\n\nSwipe for the template. PayReso can send polite reminders for you. payresoai.com",
+        "founder": "I used to think a firmer reminder got paid faster. Building PayReso changed my mind.\n\nThe reminders that get replies tend to be short, polite and easy to act on: invoice number in the subject, bank details repeated, and one clear question at the end.\n\nThat's why PayReso's reminders are polite by default. Firm can come later, if it's needed.\n\nWhat's your go-to line when you chase an invoice?\n\n— Godwin"
+      }
+    },
+    {
+      "date": "2026-12-18",
+      "type": "static",
+      "pillar": "late-payment education",
+      "topic": "Write the due date, not just the terms",
+      "bg_prompt": "Photo of a paper calendar on a desk with a pen and a cup of tea, soft window light, out-of-focus pages, deep navy and blue colour grade, cinematic, soft focus, no readable text, no logos, no faces",
+      "slides": [
+        {
+          "kind": "static",
+          "tag": "Quick tip",
+          "headline": "Write the [due date,] not just \"30 days\".",
+          "sub": "A date is harder to miss."
+        }
+      ],
+      "captions": {
+        "linkedin": "Late payment tip for UK small businesses: put the actual due date on every invoice, not just \"payment terms: 30 days\".\n\n\"30 days\" leaves room for questions: 30 days from when? From the invoice date, from receipt, from the end of the month? \"Due: 18 January 2027\" doesn't.\n\nPicture a Glasgow electrician sending a £950 invoice just before Christmas. With a clear date, there's less to debate in January, and a clear point when a polite reminder is fair.\n\nPayReso puts a clear due date on every invoice and schedules reminders around it.\n\nDo you write the due date on your invoices, or the payment terms?",
+        "instagram": "Quick tip 💡 Write the due date, not just \"30 days\".\n\n\"30 days\" from when? A clear date like \"Due 18 January 2027\" leaves nothing to debate.\n\n#invoicingtips #smallbusinessuk #latepayment #cashflow #payreso",
+        "facebook": "Quick tip: write the actual due date on every invoice, not just \"30 days\". A clear date is harder to miss and easier to chase. payresoai.com"
+      }
+    },
+    {
+      "date": "2026-12-19",
+      "type": "carousel",
+      "pillar": "product features",
+      "topic": "Reminders that sound like you",
+      "bg_prompt": "Photo of a person's hands typing on a laptop at a kitchen table, morning light, plants in background, blurred screen, deep navy and blue colour grade, cinematic, soft focus, no readable text, no logos, no faces",
+      "slides": [
+        {
+          "kind": "cover",
+          "tag": "Inside PayReso",
+          "headline": "Reminders that sound [like you]",
+          "sub": "Not like a robot →"
+        },
+        {
+          "kind": "point",
+          "num": "01",
+          "title": "Autopilot",
+          "body": "Reminders go out on a schedule, on UK working days."
+        },
+        {
+          "kind": "point",
+          "num": "02",
+          "title": "Or approve each one",
+          "body": "Prefer control? Check every reminder before it's sent."
+        },
+        {
+          "kind": "point",
+          "num": "03",
+          "title": "Personal touch",
+          "body": "Reso can help personalise the wording for each customer."
+        },
+        {
+          "kind": "point",
+          "num": "04",
+          "title": "One place",
+          "body": "Each invoice, its reminders and replies stay together."
+        },
+        {
+          "kind": "cta",
+          "headline": "Chase less. [Stay friendly.]",
+          "body": "Founding Pilot places are open.",
+          "button": "payresoai.com"
+        }
+      ],
+      "captions": {
+        "linkedin": "Automatic payment reminders only work if they sound like your business, not like a debt collector.\n\nPayReso gives UK small businesses two ways to run reminders:\n1. Autopilot: reminders go out on a schedule, on UK working days.\n2. Approve each one: you check every reminder before it's sent.\n\nReso, our assistant, can help personalise the wording for each customer. And each invoice, its reminders and customer replies stay together in one place.\n\nPicture a Bath photographer with a handful of regular clients. She might trust autopilot for most of them, and want to approve every message to her biggest client.\n\nWould you let reminders run on autopilot, or approve each one?",
+        "instagram": "Reminders that sound like you 🗣️\n\n🔁 Autopilot on UK working days\n✅ Or approve each one\n✍️ Reso helps personalise the wording\n📂 Invoice, reminders and replies in one place\n\nFounding Pilot open: link in bio.\n\n#automation #smallbusinessuk #latepayment #invoicing #payreso",
+        "facebook": "PayReso reminders can run on autopilot (on UK working days) or wait for your approval, and Reso can help personalise the wording for each customer.\n\nSwipe to see how. payresoai.com"
+      }
+    },
+    {
+      "date": "2026-12-20",
+      "type": "static",
+      "pillar": "product features",
+      "topic": "Predict: spot who may pay late",
+      "bg_prompt": "Photo of a laptop showing a blurred dashboard with soft glowing charts on a desk at night, city lights through window, deep navy and blue colour grade, cinematic, soft focus, no readable text, no logos, no faces",
+      "slides": [
+        {
+          "kind": "static",
+          "tag": "PayReso Predict",
+          "headline": "Know which customers [may pay late.]",
+          "sub": "Before you need to chase."
+        }
+      ],
+      "captions": {
+        "linkedin": "Late payment is easier to handle when you see it coming.\n\nPayReso Predict flags which customers may be likely to pay late, so UK small businesses can plan ahead instead of being surprised.\n\nPicture a Liverpool events company with three big invoices due in January. Knowing which one carries more risk helps decide where to send an early, friendly check-in, or whether to ask for a deposit next time.\n\nIt's a signal, not a guarantee, and it sits alongside your own knowledge of your customers.\n\nHow do you decide which customers to keep a closer eye on?",
+        "instagram": "Know which customers may pay late, before you need to chase 🔮\n\nPayReso Predict flags risk early, so you can plan ahead.\n\nLink in bio 👆\n\n#cashflow #smallbusinessuk #latepayment #fintech #payreso",
+        "facebook": "PayReso Predict flags which customers may pay late, so you can plan ahead instead of being surprised. payresoai.com"
+      }
+    },
+    {
+      "date": "2026-12-21",
+      "type": "carousel",
+      "pillar": "late-payment education",
+      "topic": "Get set up as a supplier before you invoice",
+      "bg_prompt": "Photo of a busy office reception desk with folders and a laptop, warm overhead lighting, empty chairs, deep navy and blue colour grade, cinematic, soft focus, no readable text, no logos, no faces",
+      "slides": [
+        {
+          "kind": "cover",
+          "tag": "Before you invoice",
+          "headline": "Get set up [as a supplier] first",
+          "sub": "4 checks that prevent delays →"
+        },
+        {
+          "kind": "point",
+          "num": "01",
+          "title": "Supplier form",
+          "body": "Many bigger customers need you on their system before they can pay."
+        },
+        {
+          "kind": "point",
+          "num": "02",
+          "title": "PO number",
+          "body": "Ask if they need a purchase order number on the invoice."
+        },
+        {
+          "kind": "point",
+          "num": "03",
+          "title": "Right inbox",
+          "body": "Get the accounts payable email, not just your contact's."
+        },
+        {
+          "kind": "point",
+          "num": "04",
+          "title": "Terms in writing",
+          "body": "Confirm the agreed payment terms before work starts."
+        },
+        {
+          "kind": "cta",
+          "headline": "Fewer delays, [fewer chases.]",
+          "body": "Founding Pilot places are open.",
+          "button": "payresoai.com"
+        }
+      ],
+      "captions": {
+        "linkedin": "A lot of late payment isn't about money at all. It's paperwork.\n\nUK small businesses working with bigger customers often find invoices stuck because of a missing supplier form or purchase order number.\n\nBefore you send the first invoice:\n1. Ask if you need to complete a supplier set-up form.\n2. Check whether they need a PO number on the invoice.\n3. Get the accounts payable email address, not just your contact's.\n4. Confirm the agreed payment terms in writing.\n\nPicture a Sheffield IT contractor whose £5,000 invoice sits unpaid for weeks because it had no PO number. Five minutes of checks up front could have avoided it.\n\nWhat's one admin step that has held up one of your invoices?",
+        "instagram": "Before you invoice a new customer ✅\n\n📝 Supplier form done?\n🔢 PO number needed?\n📧 Accounts payable email?\n🤝 Terms agreed in writing?\n\nSave this for your next new client 📌\n\n#smallbusinessuk #latepayment #invoicing #businesstips #payreso",
+        "facebook": "Lots of late invoices are a paperwork problem: a missing supplier form, no PO number, or the wrong inbox. Swipe for 4 checks to do before your first invoice. payresoai.com"
+      }
+    },
+    {
+      "date": "2026-12-22",
+      "type": "carousel",
+      "pillar": "founder story",
+      "topic": "What building PayReso taught me about late payment",
+      "bg_prompt": "Photo of a notebook with handwritten blurred notes, a laptop and a mug on a desk by a rainy window, evening, deep navy and blue colour grade, cinematic, soft focus, no readable text, no logos, no faces",
+      "slides": [
+        {
+          "kind": "cover",
+          "tag": "Founder notes",
+          "headline": "What building PayReso [taught me]",
+          "sub": "About late payment →"
+        },
+        {
+          "kind": "point",
+          "num": "01",
+          "title": "It's often process",
+          "body": "Lost emails and missing PO numbers cause more delays than bad intent."
+        },
+        {
+          "kind": "point",
+          "num": "02",
+          "title": "Chasing is emotional",
+          "body": "Nobody enjoys asking a customer for money."
+        },
+        {
+          "kind": "point",
+          "num": "03",
+          "title": "Small sums add up",
+          "body": "A few late invoices can squeeze a small business's cash."
+        },
+        {
+          "kind": "point",
+          "num": "04",
+          "title": "Consistency wins",
+          "body": "Polite, regular reminders beat one angry email."
+        },
+        {
+          "kind": "cta",
+          "headline": "Built for [UK small businesses.]",
+          "body": "Founding Pilot places are open.",
+          "button": "payresoai.com"
+        }
+      ],
+      "captions": {
+        "linkedin": "Late payment is the problem we're building PayReso around, and building it has changed how we think about it.\n\nFour lessons for UK small businesses:\n1. A lot of it is process: lost emails, missing PO numbers, the wrong contact.\n2. Chasing is emotional work. Nobody enjoys asking a customer for money.\n3. Small sums add up. A few £500 invoices paid late can squeeze a small business's cash flow.\n4. Consistency wins. Polite, regular reminders tend to work better than one angry email.\n\nPicture a Coventry cleaning company with twenty small monthly invoices: no single one is a crisis, but together they shape the month.\n\nWhich of these rings most true for your business?",
+        "instagram": "What building PayReso has taught us about late payment 💡\n\n1️⃣ It's often process, not bad intent\n2️⃣ Chasing is emotional work\n3️⃣ Small sums add up\n4️⃣ Consistency wins\n\nWhich one rings true for you? 👇\n\n#buildinpublic #founderstory #smallbusinessuk #latepayment #payreso",
+        "facebook": "Four things building PayReso has taught us about late payment: it's often process, chasing is emotional work, small sums add up, and consistency wins.\n\nSwipe through. payresoai.com",
+        "founder": "Before PayReso, I thought late payment was mostly about customers who didn't want to pay.\n\nBuilding it taught me otherwise. Much of it is process: an invoice in the wrong inbox, a missing PO number, nobody owning the follow-up. And chasing is emotional work that most owners quietly put off.\n\nThat's shaped everything we build: make the polite follow-up easy, consistent and hard to forget.\n\nWhat did you get wrong about late payment when you started out?\n\n— Godwin"
+      }
+    },
+    {
+      "date": "2026-12-23",
+      "type": "static",
+      "pillar": "late-payment education",
+      "topic": "Set a reminder for the first week of January",
+      "bg_prompt": "Photo of a cosy home office decorated subtly for Christmas, laptop closed, warm lamp and fairy lights out of focus, deep navy and blue colour grade, cinematic, soft focus, no readable text, no logos, no faces",
+      "slides": [
+        {
+          "kind": "static",
+          "tag": "Before you switch off",
+          "headline": "Put [5 January] in the diary for overdue invoices.",
+          "sub": "Future you will thank you."
+        }
+      ],
+      "captions": {
+        "linkedin": "Before UK small businesses switch off for Christmas, one late payment habit is worth five minutes: put a date in the diary to chase what's still overdue.\n\nMany accounts teams are closed between Christmas and New Year. Picture a Cambridge architect with two invoices due on 31 December. If nothing has arrived by Tuesday 5 January, a calm reminder that morning is easy, as long as it's already planned.\n\nWrite the list today: who owes what, and when it was due. January will be lighter for it.\n\nDo you chase invoices in the first week of January, or give customers a little longer?",
+        "instagram": "Before you switch off 🎄\n\nPut 5 January in the diary for anything still overdue. Make the list today: who owes what, and when it was due.\n\nFuture you will thank you 🙌\n\n#smallbusinessuk #cashflow #latepayment #christmas #payreso",
+        "facebook": "Before you switch off for Christmas, make a list of what's still owed and put 5 January in the diary to follow up. Future you will thank you. payresoai.com",
+        "founder": "A small thing I do before any break: write down every invoice that's still open, and put a date in the diary to follow up.\n\nIt takes five minutes and means January starts with a plan instead of a vague worry.\n\nAre you switching off completely this Christmas, or keeping an eye on things?\n\n— Godwin"
+      }
+    },
+    {
+      "date": "2026-12-24",
+      "type": "carousel",
+      "pillar": "late-payment education",
+      "topic": "New year, new payment terms: 4 things to review",
+      "bg_prompt": "Photo of a fresh notebook, pen and coffee on a clean desk with a window showing a frosty morning, deep navy and blue colour grade, cinematic, soft focus, no readable text, no logos, no faces",
+      "slides": [
+        {
+          "kind": "cover",
+          "tag": "For 2027",
+          "headline": "Review your [payment terms]",
+          "sub": "4 things to check →"
+        },
+        {
+          "kind": "point",
+          "num": "01",
+          "title": "Your standard terms",
+          "body": "Are they clear, and do new customers see them before work starts?"
+        },
+        {
+          "kind": "point",
+          "num": "02",
+          "title": "Deposits",
+          "body": "Consider a deposit for new customers or bigger jobs."
+        },
+        {
+          "kind": "point",
+          "num": "03",
+          "title": "Stage payments",
+          "body": "Split long projects into stages, so you're not waiting until the end."
+        },
+        {
+          "kind": "point",
+          "num": "04",
+          "title": "Late payment clause",
+          "body": "State your approach to late payment up front."
+        },
+        {
+          "kind": "cta",
+          "headline": "Start 2027 [on the right terms.]",
+          "body": "General info, not legal advice.",
+          "button": "payresoai.com"
+        }
+      ],
+      "captions": {
+        "linkedin": "The quiet days around Christmas are a good time for UK small businesses to review payment terms before 2027.\n\nFour things to check:\n1. Your standard terms: clear, and seen by new customers before work starts.\n2. Deposits for new customers or bigger jobs.\n3. Stage payments on long projects, so you're not waiting until the end.\n4. A late payment clause that sets out your approach up front.\n\nPicture a Bristol kitchen fitter who takes a deposit and stage payments on a £12,000 job. Cash comes in as the work happens, not months after.\n\nWhat's one change you're making to your payment terms next year?\n\nGeneral info, not legal advice.",
+        "instagram": "New year, new payment terms 📝\n\n1️⃣ Clear standard terms\n2️⃣ Deposits for new customers\n3️⃣ Stage payments on big jobs\n4️⃣ A late payment clause\n\nSave this for January 📌 General info, not legal advice.\n\n#smallbusinessuk #cashflow #latepayment #newyear #payreso",
+        "facebook": "Before 2027, review your payment terms: clear standard terms, deposits, stage payments on long jobs, and a late payment clause.\n\nSwipe for the checklist. General info, not legal advice. payresoai.com",
+        "founder": "One thing I'd tell any new business owner: your payment terms are part of your product.\n\nDeposits and stage payments aren't rude. They're clear. And clear terms tend to make the difficult conversations less likely later.\n\nWhat's one thing you'll change about how you get paid in 2027?\n\n— Godwin"
+      }
+    },
+    {
+      "date": "2026-12-25",
+      "type": "static",
+      "pillar": "founder story",
+      "topic": "Merry Christmas from PayReso",
+      "bg_prompt": "Photo of a warm living room with a softly lit Christmas tree and fairy lights, out of focus, cosy and calm, deep navy and blue colour grade, cinematic, soft focus, no readable text, no logos, no faces",
+      "slides": [
+        {
+          "kind": "static",
+          "tag": "From all of us",
+          "headline": "Merry Christmas. [Take a proper break.]",
+          "sub": "The invoices can wait until January."
+        }
+      ],
+      "captions": {
+        "linkedin": "Merry Christmas from PayReso.\n\nRunning a UK small business rarely leaves room for a real break, especially when late payments are on your mind. Whether you're closed until January or working through, we hope you get some proper time off.\n\nThank you to everyone who has followed, commented and shared since we started posting this year.\n\nHow are you spending the break?",
+        "instagram": "Merry Christmas from PayReso 🎄\n\nTake a proper break. The invoices can wait until January.\n\nThank you for following along this year ❤️\n\n#merrychristmas #smallbusinessuk #payreso",
+        "facebook": "Merry Christmas from PayReso 🎄 Take a proper break. The invoices can wait until January. Thank you for following along this year."
+      }
+    },
+    {
+      "date": "2026-12-26",
+      "type": "carousel",
+      "pillar": "founding pilot",
+      "topic": "What you get as a Founding Pilot",
+      "bg_prompt": "Photo of a bright co-working space in winter with a laptop and notebook on a wooden table, soft light, deep navy and blue colour grade, cinematic, soft focus, no readable text, no logos, no faces",
+      "slides": [
+        {
+          "kind": "cover",
+          "tag": "Founding Pilot",
+          "headline": "What you get as a [Founding Pilot]",
+          "sub": "Places are open →"
+        },
+        {
+          "kind": "point",
+          "num": "01",
+          "title": "Branded invoices",
+          "body": "Your logo and business details, with a clear link for customers."
+        },
+        {
+          "kind": "point",
+          "num": "02",
+          "title": "Automatic reminders",
+          "body": "Polite reminders on autopilot, or approve each one."
+        },
+        {
+          "kind": "point",
+          "num": "03",
+          "title": "Reso and Predict",
+          "body": "An assistant for wording, and a flag on who may pay late."
+        },
+        {
+          "kind": "point",
+          "num": "04",
+          "title": "Founding pricing",
+          "body": "Plus a direct line to the team and a say in what's next."
+        },
+        {
+          "kind": "cta",
+          "headline": "Join the [Founding Pilot.]",
+          "body": "Places are limited.",
+          "button": "payresoai.com"
+        }
+      ],
+      "captions": {
+        "linkedin": "UK small businesses lose hours every month to late payment admin. Here's what PayReso's Founding Pilot includes today:\n1. Branded invoices with your logo and business details.\n2. Automatic polite reminders, on autopilot or approved one by one.\n3. Reso, our assistant, and Predict, which flags customers who may pay late.\n4. Founding pricing and a direct line to the team.\n\nPicture a Nottingham recruitment consultancy with a dozen open invoices: sending them, reminding politely and seeing the replies in one place is the job PayReso is built for.\n\nWhat would make invoice chasing feel less like a chore for you?",
+        "instagram": "What you get as a Founding Pilot 🚀\n\n📄 Branded invoices\n🔁 Automatic polite reminders\n🤖 Reso + Predict\n💷 Founding pricing\n\nPlaces are limited: link in bio.\n\n#foundingpilot #smallbusinessuk #latepayment #ukstartup #payreso",
+        "facebook": "Founding Pilot places are open: branded invoices, automatic polite reminders, Reso, Predict, founding pricing and a direct line to the team.\n\nSwipe for details. payresoai.com"
+      }
+    },
+    {
+      "date": "2026-12-27",
+      "type": "static",
+      "pillar": "late-payment education",
+      "topic": "Fixed compensation for late B2B invoices",
+      "bg_prompt": "Photo of coins and a printed invoice on a wooden desk beside a laptop, soft lamp light, shallow depth of field, deep navy and blue colour grade, cinematic, soft focus, no readable text, no logos, no faces",
+      "slides": [
+        {
+          "kind": "static",
+          "tag": "Know your rights",
+          "headline": "Paid late? You may claim [£40, £70 or £100.]",
+          "sub": "Depends on the invoice size. General info, not legal advice."
+        }
+      ],
+      "captions": {
+        "linkedin": "Late payment compensation is a right many UK small businesses don't know about.\n\nFor late business-to-business invoices, you can usually claim a fixed sum on top of the debt:\n• £40 for debts under £1,000\n• £70 for £1,000 to £9,999.99\n• £100 for £10,000 or more\n\nPicture a Derby sign maker paid late on a £2,500 invoice: that's £70. Many owners choose not to claim it, but it's worth knowing it's there.\n\nHave you ever claimed fixed compensation on a late invoice?\n\nGeneral info, not legal advice.",
+        "instagram": "Paid late by another business? You may be able to claim fixed compensation 💷\n\n£40: under £1,000\n£70: £1,000 to £9,999.99\n£100: £10,000+\n\nGeneral info, not legal advice.\n\n#latepayment #smallbusinessuk #knowyourrights #cashflow #payreso",
+        "facebook": "Paid late by another business? UK law usually lets you claim fixed compensation: £40 (under £1,000), £70 (£1,000 to £9,999.99) or £100 (£10,000+).\n\nGeneral info, not legal advice. payresoai.com"
+      }
     }
   ]
 }
