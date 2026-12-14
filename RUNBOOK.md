@@ -88,6 +88,16 @@ If prEditByNetwork fails with "chip not found", the editor opened with only one 
 (seen 24 Nov: only LinkedIn). Click the Facebook and Instagram icons at the top of the editor so all
 three are highlighted, then continue from `prEditByNetwork()`.
 
+**14 Dec 2026: Metricool replaced the date picker.** The date button now reads e.g.
+"Dec 21, 2026, 10:00 AM" (comma after the year) and is `button.mc-picker-trigger`, so `prOpenDate`
+throws "date button not found" and `prDate` no longer works. Until the helpers are updated, set the
+date by hand: click `button.mc-picker-trigger` (JS click works) → screenshot → real-click the day in
+the month grid → click the time dropdown → click AM → click the hour → for minutes, JS:
+`[...document.querySelectorAll('button.mc-date-picker-option')].find(e=>e.textContent.trim()==='00').click()`
+→ check `document.querySelector('button.mc-picker-trigger').textContent` → close the picker with a
+real click on the editor header ("New post", no longer "Create new post"). The editor no longer
+shows an Auto publish toggle; the button reads **Schedule 3**, and a real click on it worked.
+
 Then take a screenshot and check: 3 network icons, the images in each network tab, the date
 button showing TARGET 10:00 AM, "Auto publish" on, and the button reading **Schedule 3**.
 Then `await prSchedule(3)`.
