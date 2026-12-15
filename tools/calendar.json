@@ -856,8 +856,8 @@
         {
           "kind": "point",
           "num": "01",
-          "title": "It's often process",
-          "body": "Lost emails and missing PO numbers cause more delays than bad intent."
+          "title": "Process matters",
+          "body": "A lost email or the wrong contact can hold up an invoice."
         },
         {
           "kind": "point",
@@ -875,7 +875,7 @@
           "kind": "point",
           "num": "04",
           "title": "Consistency wins",
-          "body": "Polite, regular reminders beat one angry email."
+          "body": "Polite, regular reminders usually beat one angry email."
         },
         {
           "kind": "cta",
@@ -885,10 +885,10 @@
         }
       ],
       "captions": {
-        "linkedin": "Late payment is the problem we're building PayReso around, and building it has changed how we think about it.\n\nFour lessons for UK small businesses:\n1. A lot of it is process: lost emails, missing PO numbers, the wrong contact.\n2. Chasing is emotional work. Nobody enjoys asking a customer for money.\n3. Small sums add up. A few £500 invoices paid late can squeeze a small business's cash flow.\n4. Consistency wins. Polite, regular reminders tend to work better than one angry email.\n\nPicture a Coventry cleaning company with twenty small monthly invoices: no single one is a crisis, but together they shape the month.\n\nWhich of these rings most true for your business?",
-        "instagram": "What building PayReso has taught us about late payment 💡\n\n1️⃣ It's often process, not bad intent\n2️⃣ Chasing is emotional work\n3️⃣ Small sums add up\n4️⃣ Consistency wins\n\nWhich one rings true for you? 👇\n\n#buildinpublic #founderstory #smallbusinessuk #latepayment #payreso",
-        "facebook": "Four things building PayReso has taught us about late payment: it's often process, chasing is emotional work, small sums add up, and consistency wins.\n\nSwipe through. payresoai.com",
-        "founder": "Before PayReso, I thought late payment was mostly about customers who didn't want to pay.\n\nBuilding it taught me otherwise. Much of it is process: an invoice in the wrong inbox, a missing PO number, nobody owning the follow-up. And chasing is emotional work that most owners quietly put off.\n\nThat's shaped everything we build: make the polite follow-up easy, consistent and hard to forget.\n\nWhat did you get wrong about late payment when you started out?\n\n— Godwin"
+        "linkedin": "Late payment is the problem we're building PayReso around, and building it has changed how we think about it.\n\nFour lessons for UK small businesses:\n1. Some of it is process: a lost email, the wrong contact, nobody owning the follow-up.\n2. Chasing is emotional work. Nobody enjoys asking a customer for money.\n3. Small sums add up. A few £500 invoices paid late can squeeze a small business's cash flow.\n4. Consistency wins. Polite, regular reminders tend to work better than one angry email.\n\nPicture a Coventry cleaning company with twenty small monthly invoices: no single one is a crisis, but together they shape the month.\n\nWhich of these rings most true for your business?",
+        "instagram": "What building PayReso has taught us about late payment 💡\n\n1️⃣ Process matters, not just intent\n2️⃣ Chasing is emotional work\n3️⃣ Small sums add up\n4️⃣ Consistency wins\n\nWhich one rings true for you? 👇\n\n#buildinpublic #founderstory #smallbusinessuk #latepayment #payreso",
+        "facebook": "Four things building PayReso has taught us about late payment: process matters, chasing is emotional work, small sums add up, and consistency wins.\n\nSwipe through. payresoai.com",
+        "founder": "Before PayReso, I thought late payment was mostly about customers who didn't want to pay.\n\nBuilding it taught me otherwise. Some of it is process: an invoice in the wrong inbox, nobody owning the follow-up. And chasing is emotional work that most owners quietly put off.\n\nThat's shaped everything we build: make the polite follow-up easy, consistent and hard to forget.\n\nWhat did you get wrong about late payment when you started out?\n\n— Godwin"
       }
     },
     {
