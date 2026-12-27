@@ -152,7 +152,7 @@ window.prGoWeek = async function (iso) {
     // The week navigator is [<] [calendar-week button] [>]; take the button after the middle one.
     // 15 Dec 2026: the fa-calendar-week icon is gone; fall back to the button showing the week range ("Dec 13 – 19, 2026").
     const wk = [...document.querySelectorAll('button')].find(b => b.querySelector('i.fa-calendar-week') && b.offsetParent)
-      || [...document.querySelectorAll('button')].find(b => b.offsetParent && /[A-Z][a-z]{2} \d{1,2} – .*\d{4}/.test(b.textContent));
+      || [...document.querySelectorAll('button')].find(b => b.offsetParent && /[A-Z][a-z]{2} \d{1,2}(, \d{4})? – .*\d{4}/.test(b.textContent));
     const wr = wk && wk.getBoundingClientRect();
     const next = wk && [...document.querySelectorAll('button')]
       .filter(b => b.offsetParent && Math.abs(b.getBoundingClientRect().top - wr.top) < 6 && b.getBoundingClientRect().left >= wr.right - 2)
