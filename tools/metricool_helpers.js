@@ -142,7 +142,8 @@ window.prSchedule = async function (expectN) {
 window.prExists = function (iso) {
   const col = document.querySelector('td.fc-timegrid-col[data-date="' + iso + '"]');
   if (!col) return 'week not shown';
-  return [...col.querySelectorAll('.fc-event')].map(e => e.innerText.replace(/\s+/g, ' ').trim())
+  // textContent, not innerText: innerText is empty while the browser pane is hidden (28 Dec 2026).
+  return [...col.querySelectorAll('.fc-event:not(.fc-bg-event)')].map(e => e.textContent.replace(/\s+/g, ' ').trim())
     .filter(t => /\d{1,2}:\d{2} [AP]M/.test(t)).map(t => t.slice(0, 70));
 };
 
