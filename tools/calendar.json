@@ -1460,8 +1460,8 @@
         {
           "kind": "point",
           "num": "02",
-          "title": "Who to invoice",
-          "body": "Get the name and email of the person who approves payment."
+          "title": "Where invoices go",
+          "body": "Ask for the right contact or accounts inbox to send them to."
         },
         {
           "kind": "point",
@@ -1483,9 +1483,9 @@
         }
       ],
       "captions": {
-        "linkedin": "Payment terms are easiest to agree before the first invoice, not after it's late. Four things UK small businesses can settle with a new client:\n\n1. The due date: when invoices are due, agreed before work starts.\n2. Who to invoice: the name and email of the person who approves payment.\n3. What they need: anything that must be on the invoice, such as an order number.\n4. Put it in writing: confirm the terms by email so both sides have a record.\n\nPicture a Reading software contractor starting with a new client in January: a five-minute email now can save weeks of chasing in March.\n\nWhat's one thing you always agree with a new client before starting work?",
-        "instagram": "New client? Agree payment terms first 🤝\n\n1️⃣ The due date\n2️⃣ Who to invoice\n3️⃣ What they need on the invoice\n4️⃣ Put it in writing\n\nSwipe for details 👉\n\n#smallbusinessuk #freelanceuk #paymentterms #latepayment #payreso",
-        "facebook": "New client this January? Agree four things before you start: the due date, who to invoice, what they need on the invoice, and confirm it all in writing.\n\nSwipe through. payresoai.com",
+        "linkedin": "Payment terms are easiest to agree before the first invoice, not after it's late. Four things UK small businesses can settle with a new client:\n\n1. The due date: when invoices are due, agreed before work starts.\n2. Where invoices go: the right contact or accounts inbox.\n3. What they need: anything that must be on the invoice, such as an order number.\n4. Put it in writing: confirm the terms by email so both sides have a record.\n\nPicture a Reading software contractor starting with a new client in January: a five-minute email now can save weeks of chasing in March.\n\nWhat's one thing you always agree with a new client before starting work?",
+        "instagram": "New client? Agree payment terms first 🤝\n\n1️⃣ The due date\n2️⃣ Where invoices go\n3️⃣ What they need on the invoice\n4️⃣ Put it in writing\n\nSwipe for details 👉\n\n#smallbusinessuk #freelanceuk #paymentterms #latepayment #payreso",
+        "facebook": "New client this January? Agree four things before you start: the due date, where invoices go, what they need on the invoice, and confirm it all in writing.\n\nSwipe through. payresoai.com",
         "founder": "If I could give one piece of advice to someone starting with a new client: talk about payment before the work, not after.\n\nIt feels awkward for about thirty seconds. But agreeing the due date and who to send the invoice to tends to save far more awkwardness later.\n\nWhat's the one payment question you always ask a new client?\n\n— Godwin"
       }
     },
